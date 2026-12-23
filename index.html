@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css">
+        <title>CleanTogether</title>
+    </head>
+
+    <body>
+        <header>
+            <h1>CleanTogether</h1>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#household">Team</a>
+                <a href="#schedule">Schedule</a>
+                <a href="#login">Login</a>
+            </nav>
+        </header>
+
+        <main>
+
+            <!-- Home Section -->
+            <section class="welcome" id="home">
+                <h2>Welcome to Clean Together</h2>
+                <p>Organize cleaning tasks and share responsibilities with your friends.</p>
+                <button type="button">View cleaning schedule</button>
+            </section>
+
+            <!-- Team Section -->
+            <section class="household" id="household">
+                <h2>Add Your Household Members</h2>
+                <p>Add people who live together and share cleaning responsibilities</p>
+                <form>
+                 <label for="member-name">Member First Name</label>
+                 <input type="text" id="member-name"name="member-name"placeholder="Enter member's first name"required>
+                  <button type="submit">Add Member</button>
+                </form>
+                <ul id="member-list"></ul>
+
+               
+            </section>
+
+            <!-- Cleaning Schedule -->
+            <section class="schedule" id="schedule">
+                <h2>Monthly Cleaning Schedule</h2>
+                <p>See who is responsible for cleaning the house each day of the week.</p>
+
+                <div class="week-navigation">
+                    <button type="button">Week 1</button>
+                    <button type="button">Week 2</button>
+                    <button type="button">Week 3</button>
+                    <button type="button">Week 4</button>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Day</th>
+                            <th>Assigned Person</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="schedule-list">
+                        <tr>
+                            <td>Monday</td>
+                            <td>Nati</td>
+                            <td>Pending</td>
+                        </tr>
+                        <tr>
+                            <td>Tuesday</td>
+                            <td>Yabsira</td>
+                            <td>Pending</td>
+                        </tr>
+                        <tr>
+                            <td>Wednesday</td>
+                            <td>Russom</td>
+                            <td>Pending</td>
+                        </tr>
+                        <tr>
+                            <td>Thursday</td>
+                            <td>Muse</td>
+                            <td>Pending</td>
+                        </tr>
+                        <tr>
+                            <td>Friday</td>
+                            <td>Simon</td>
+                            <td>Pending</td>
+                        </tr>
+                        <tr>
+                            <td>Saturday</td>
+                            <td>Weekend</td>
+                            <td>Weekend</td>
+                        </tr>
+                        <tr>
+                            <td>Sunday</td>
+                            <td>Weekend</td>
+                            <td>Weekend</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Login Section -->
+            <section class="login" id="login">
+                <h2>Welcome Back</h2>
+                <p>Login to your household account.</p>
+
+                <form>
+                    <label for="login-email">Email</label>
+                    <input type="email" id="login-email"
+                        name="email" placeholder="Enter your email">
+
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password"
+                        name="password" placeholder="Enter your password">
+
+                    <button type="submit">Login</button>
+
+                    <a href="#forgot-password">Forgot password?</a>
+
+                    <p>Don't have an account?
+                        <a href="#register">Create account</a>
+                    </p>
+                </form>
+            </section>
+
+            <!-- Register Section -->
+            <section class="register" id="register">
+                <h2>Create Your Account</h2>
+                <p>Join your household and start sharing cleaning responsibilities.</p>
+
+                <form>
+                    <label for="first-name">First Name</label>
+                    <input type="text" id="first-name"
+                        name="first-name" placeholder="Enter your name">
+
+                    <label for="register-email">Email</label>
+                    <input type="email" id="register-email"
+                        name="email" placeholder="Enter your email">
+
+                    <label for="register-password">Password</label>
+                    <input type="password" id="register-password"
+                        name="password" placeholder="Enter your password">
+
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password"
+                        name="confirm-password" placeholder="Confirm your password">
+
+                    <button type="submit">Create Account</button>
+                    <div class="household-option">
+                         <button type="button">Create a New Household</button>
+
+                         <button type="button">Join an Existing Household</button>
+
+                    </div>
+                    <p>Already have an account?
+                        <a href="#login">Login</a>
+                    </p>
+                </form>
+            </section>
+
+            <!--forgot section-->
+            <section class="forgot-password" id="forgot-password">
+                   <h2>Reset Your Password</h2>
+                <p>Enter your email address to reset your password.</p>
+          <form>
+         <label for="reset-email">Email</label>
+         <input type="email"id="reset-email"name="email"placeholder="Enter your email">
+        <button type="submit">Reset your password</button>
+        <p>Remember your password?<a href="#login">Login</a></p>
+          </form>
+
+            </section>
+            
+
+        </main>
+
+        <footer>
+            <p>&copy; 2026 by Yabsira</p>
+        </footer>
+
+    </body>
+</html>

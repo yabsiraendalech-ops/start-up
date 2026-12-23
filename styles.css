@@ -1,0 +1,174 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    margin: 0;
+    background-color:lightgray;
+    color:darkgray;
+    min-height: 100vh;
+}
+main{
+    max-width:1100px;
+    padding:30px 20px;
+    margin:40px auto;
+    min-height:80vh;
+    gap:30px;
+    display: flex;
+    flex-direction: column;
+}
+header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 20px 40px;
+  border-bottom: 1px solid #e5e7eb;
+  
+  
+}
+header h1{
+    color:	#2563eb;
+    font-size:26px;
+    font-weight:700;
+    margin: 0;
+    letter-spacing: -1px;
+}
+header nav{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+}
+header nav a{
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s ease;
+    padding:7px 7px;
+    border-radius: 15px;
+}
+header nav a:hover{
+    color:#121715;
+    background-color: #E8F0EA;
+}
+
+.welcome {
+   background-color: darkblue;
+   border-radius:30px;
+   padding:20px 30px;
+   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+   color: #E8F0EA;
+   margin-bottom: 30px;
+
+ 
+}
+.welcome h2{
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom:30px;
+    font-size: clamp(26px, 4vw, 42px);
+
+}
+.welcome p{
+font-size:clamp(16px,3vw,18px);
+margin-bottom:30px ;
+color: white;
+font-weight: 300;
+
+}
+.welcome button{
+    border-radius:40px ;
+    padding: 10px 20px;
+    color:gray ;
+    transition: all 0.3s ease;
+   box-shadow: none;
+    border: none;
+    cursor: pointer;
+}
+.welcome button:hover{
+    background-color: #acc6b3 ;
+    color:blue;
+   
+    }
+    .household,.schedule{
+        padding:10px 20px 30px 40px;
+        margin-bottom:30px;
+        color: #121715;
+       background-color: transparent;
+
+    }
+    .household h2{
+        font-size:clamp(25px,4vw,32px);
+        font-weight:700;
+        color:darkblue;
+        padding:10px ;
+
+       text-align: center;
+    }
+    .household p{
+        font-size: clamp(16px, 3vw,18px);
+        font-weight: 300;
+       text-align: center;
+       margin-bottom: 40px;
+    }
+    #member-name{
+         border-radius: 30px;
+    border: none;
+    padding: 10px;
+    font-size: 12px;
+    transition: all 0.3s ease;
+    color: gray;
+    cursor: pointer;
+    
+    }
+    #member-name:hover{
+        background-color: #acc6b3;
+        color: #2563eb;
+    }
+ .household button{
+    border-radius: 30px;
+    border: none;
+    background-color:darkblue;
+    color: white;
+    padding: 10px;
+    cursor:pointer;
+
+ }
+ .household button:hover{
+    background-color: red;
+
+ }
+ #member-list{
+    padding: 30px;
+    margin:20px;
+    gap:10px;
+    list-style-type:none;
+   display: flex;
+   flex-direction: column;
+ }
+ #member-list li{
+   padding:15px 15px;
+   border-bottom:1px solid #e5e7eb;
+   background-color:transparent;
+   color:black;
+   font-size: clamp(16px ,4vw,18px);
+   font-weight: 300;
+
+ }
+ .schedule h2{
+    color:darkblue;
+    text-align: center;
+    margin-bottom:20px;
+    font-size:clamp(20px,4vw,32px);
+    font-weight:700;
+    
+
+ }
+ .schedule p{
+    text-align: center;
+    color: black;
+    font-size:clamp(15px,3vw,17px) ;
+    font-weight:300;
+   
+ }
+ 
